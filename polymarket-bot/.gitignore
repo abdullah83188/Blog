@@ -1,0 +1,11 @@
+.env
+*.pyc
+__pycache__/
+*.db
+logs/
+data/
+venv/
+.venv/
+*.log
+.DS_Store
+config.yaml
